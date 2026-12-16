@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Nupcial — Invitación de Boda Digital",
+  "description": "Invitación de boda digital editorial, sensorial y personalizable en vivo con estética de lujo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
